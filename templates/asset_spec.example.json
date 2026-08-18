@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "CHEST_20260818_A",
+  "asset_id": "icon_chest_iron_001",
+  "category": "chest",
+  "subject": "重型铁制宝箱",
+  "variant": "冰霜附魔、闭合",
+  "materials": ["black_iron", "blue_crystal"],
+  "composition": {
+    "view": "three_quarter_top",
+    "alignment": "center",
+    "safe_margin_pct": 10
+  },
+  "style_profile": "project_a_icon_v3",
+  "references": [],
+  "must_have": ["double_latch", "blue_rune"],
+  "must_not_have": ["text", "coin", "character"],
+  "generation": {
+    "candidate_count": 4,
+    "max_attempts": 2,
+    "seed_policy": "recorded_random"
+  },
+  "data_clearance": "internal"
+}

@@ -1,0 +1,13 @@
+# ComfyUI 热模型目录。推理只从 Runtime NVMe/SSD 加载，不直接读 E 盘 HDD。
+aifde:
+  base_path: E:/AI_FDE/AIAssetRuntime/ModelsHot/ComfyUI
+  checkpoints: Checkpoints/
+  loras: LoRA/
+  vae: VAE/
+  controlnet: ControlNet/
+  ipadapter: IPAdapter/
+  clip_vision: clip_vision/
+  upscale_models: upscale_models/
+  embeddings: embeddings/
+  diffusion_models: diffusion_models/
+  text_encoders: text_encoders/

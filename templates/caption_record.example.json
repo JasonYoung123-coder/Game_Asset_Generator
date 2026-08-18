@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "icon_chest_iron_001",
+  "image_sha256": "",
+  "dataset_version": "icons_style_v1",
+  "status": "auto",
+  "annotator": {
+    "vlm_model_id": "",
+    "vlm_sha256": "",
+    "tagger_model_id": "",
+    "tagger_sha256": "",
+    "prompt_template_version": "icon_caption_v1",
+    "vocab_version": "project_a_vocab_v3"
+  },
+  "attributes": {
+    "category": "chest",
+    "subject": "heavy iron chest",
+    "materials": ["black_iron", "blue_crystal"],
+    "colors": ["iron_gray", "frost_blue"],
+    "view": "three_quarter_top",
+    "state": "closed",
+    "rarity": "rare",
+    "background": "isolated",
+    "effects": ["frost_rune_glow"],
+    "has_text_or_ui": false
+  },
+  "confidence": 0.86,
+  "raw_vlm_caption": "",
+  "filtered_tags": ["chest", "metal", "blue gem", "glow"],
+  "dropped_tags": ["masterpiece", "best quality"],
+  "compiled_caption": "prja_icon_style, game inventory icon, closed heavy iron chest, black iron and blue crystal, double latch, glowing frost rune, three-quarter top view, centered object, isolated background"
+}

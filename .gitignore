@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Local secrets and runtime
+.env
+.env.local
+*.sqlite
+*.db
+*.log
+/AIAssetRuntime/
+
+# Models and generated assets (never commit)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Local training images (keep captions/style.json; do not publish third-party PNGs)
+训练用素材/**/*.png
+训练用素材/**/*.jpg
+训练用素材/**/*.jpeg
+训练用素材/**/*.webp
+训练用素材/**/*.txt
+!训练用素材/使用说明.txt
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp

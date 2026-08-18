@@ -1,0 +1,11 @@
+{
+  "vocab_version": "project_a_vocab_v3",
+  "trigger_word": "prja_icon_style",
+  "synonyms": {
+    "iron": "black_iron",
+    "ice": "frost",
+    "top-down": "three_quarter_top",
+    "topdown": "three_quarter_top"
+  },
+  "required_fields": ["category", "subject", "view", "state", "background"]
+}

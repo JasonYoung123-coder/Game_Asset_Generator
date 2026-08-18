@@ -1,0 +1,14 @@
+把参考图标按风格放进子文件夹。每个子文件夹里：PNG 是素材，同名 .txt 是训练 Caption（可手改）。
+
+新建武器风格并标注、训练：
+  E:\AI_FDE\scripts\windows\Run-StylePack.ps1 -Style 武器 -Action init
+  （把 PNG 放进本目录的「武器」子文件夹）
+  E:\AI_FDE\scripts\windows\Run-StylePack.ps1 -Style 武器 -Action annotate
+  （按需改 *.txt）
+  E:\AI_FDE\scripts\windows\Run-StylePack.ps1 -Style 武器 -Action train
+
+切换已训练风格（不必重训）：
+  E:\AI_FDE\scripts\windows\Run-StylePack.ps1 -Style 天赋书 -Action switch
+  然后重新拖入 workflows\00_SDXL_Icon_T2I_入门.json
+
+已有 .txt 时 annotate 默认跳过，避免覆盖手改。要重标加 -OverwriteCaptions。

@@ -1,0 +1,13 @@
+width: 1024
+height: 1024
+sampler: "dpmpp_2m_sde"
+scheduler: "karras"
+steps: 32
+cfg: 5.5
+lora_weight: 0.8
+candidate_count: 4
+candidate_count_max: 8
+auto_retry_max: 2
+delivery_sizes: [512, 256, 128, 64, 32]
+safe_margin_pct: 10
+negative_prompt: "text, watermark, signature, logo, extra objects, photorealistic, human, character, multiple items"

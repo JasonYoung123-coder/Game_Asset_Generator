@@ -1,0 +1,23 @@
+# 本机路径与端口。AIAssetRuntime 位于工程目录下，但不提交 Git。
+project_root: "E:/AI_FDE"
+runtime_root: "E:/AI_FDE/AIAssetRuntime"
+vault_root: "E:/AIAssetVault"
+
+comfyui:
+  host: "127.0.0.1"
+  port: 8188
+  listen: "127.0.0.1"
+  extra_model_paths: "E:/AI_FDE/configs/comfyui.extra_model_paths.yaml"
+
+orchestrator:
+  host: "127.0.0.1"
+  port: 8088
+  database_uri: "sqlite:///E:/AI_FDE/AIAssetRuntime/Data/orchestrator.sqlite"
+
+disk:
+  runtime_warn_pct: 75
+  runtime_stop_low_priority_pct: 85
+
+style:
+  default_profile: "project_a_icon_v3"
+  trigger_word: "prja_icon_style"

@@ -1,0 +1,69 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 0,
+      "steps": 32,
+      "cfg": 5.5,
+      "sampler_name": "dpmpp_2m_sde",
+      "scheduler": "karras",
+      "denoise": 1,
+      "model": ["10", 0],
+      "positive": ["6", 0],
+      "negative": ["7", 0],
+      "latent_image": ["5", 0]
+    },
+    "class_type": "KSampler",
+    "_meta": {"title": "KSampler"}
+  },
+  "4": {
+    "inputs": {"ckpt_name": "sd_xl_base_1.0.safetensors"},
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {"title": "Load Checkpoint"}
+  },
+  "5": {
+    "inputs": {"width": 1024, "height": 1024, "batch_size": 1},
+    "class_type": "EmptyLatentImage",
+    "_meta": {"title": "Empty Latent Image"}
+  },
+  "6": {
+    "inputs": {"text": ["10", 2], "clip": ["10", 1]},
+    "class_type": "CLIPTextEncode",
+    "_meta": {"title": "Positive"}
+  },
+  "7": {
+    "inputs": {"text": "multiple books, open book, library, bookshelf, collage, contact sheet, sprite sheet, icon sheet, grid, collection, several, extra icons, split screen, montage, concept art sheet, UI layout, readable text, watermark, signature, photorealistic, human", "clip": ["10", 1]},
+    "class_type": "CLIPTextEncode",
+    "_meta": {"title": "Negative"}
+  },
+  "8": {
+    "inputs": {"samples": ["3", 0], "vae": ["4", 2]},
+    "class_type": "VAEDecode",
+    "_meta": {"title": "VAE Decode"}
+  },
+  "9": {
+    "inputs": {"filename_prefix": "aifde/icons/talent_book", "images": ["12", 0]},
+    "class_type": "SaveImage",
+    "_meta": {"title": "Save Transparent PNG"}
+  },
+  "12": {
+    "inputs": {
+      "image": ["8", 0],
+      "tolerance": 32.0,
+      "feather": 2,
+      "safe_margin_pct": 10
+    },
+    "class_type": "AIFDEIsolateIconAlpha",
+    "_meta": {"title": "抠透明底 + 居中"}
+  },
+  "10": {
+    "inputs": {
+      "model": ["4", 0],
+      "clip": ["4", 1],
+      "style": "天赋书",
+      "extra_prompt": "",
+      "strength": 0.8
+    },
+    "class_type": "AIFDEStyleLoader",
+    "_meta": {"title": "AIFDE 风格切换"}
+  }
+}

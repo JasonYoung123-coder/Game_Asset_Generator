@@ -1,0 +1,9 @@
+{
+  "style_id": "天赋书",
+  "trigger_word": "prja_icon_style",
+  "lora_filename": "project_a_style_lora_v0.1.safetensors",
+  "lora_weight": 0.8,
+  "repeats": 10,
+  "sha256": "649d5ea88cf16223d1dd810dd706be72e64be1c802d9109561d4daf7d86565b6",
+  "default_prompt": "prja_icon_style, game inventory icon, one single closed fantasy talent book, thick hardcover tome with gold corner fittings, painted emblem on the cover, leather binding, three-quarter view, centered object, isolated background, single item"
+}

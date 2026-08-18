@@ -1,0 +1,3 @@
+batch_id,asset_id,category,subject,variant,materials,composition,style_profile,reference_uri,reference_mode,mask_uri,must_have,must_not_have,candidate_count,priority,due_date,owner,data_clearance
+CHEST_20260818_A,icon_chest_iron_001,chest,重型铁制宝箱,"冰霜附魔、闭合","黑铁、蓝色水晶","3/4 俯视、居中",project_a_icon_v3,,structure,,双锁扣;蓝色符文,文字;金币;人物,4,normal,2026-08-21,team_a,internal
+CHEST_20260818_A,icon_chest_wood_002,chest,橡木储物箱,闭合,橡木,正面居中,project_a_icon_v3,,,,"金属包角",文字;人物,4,normal,2026-08-21,team_a,internal

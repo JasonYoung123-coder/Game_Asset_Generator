@@ -1,0 +1,25 @@
+# 热模型登记。正式商用前仍需法务确认许可证适用范围。
+models:
+  - id: sdxl-official-base-v1
+    type: checkpoint
+    filename: sd_xl_base_1.0.safetensors
+    sha256: "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+    source: "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+    license: "CreativeML Open RAIL++-M"
+    license_record_id: "pending_legal_review"
+    status: installed_baseline
+    path: "E:/AI_FDE/AIAssetRuntime/ModelsHot/ComfyUI/Checkpoints/sd_xl_base_1.0.safetensors"
+    bytes: 6938078334
+  - id: project_a_style_lora_v0.1
+    type: lora
+    filename: project_a_style_lora_v0.1.safetensors
+    sha256: "649d5ea88cf16223d1dd810dd706be72e64be1c802d9109561d4daf7d86565b6"
+    source: "local-train:icons_books_v0.1_exp"
+    license: "project-internal-candidate"
+    license_record_id: "pending_legal_review"
+    status: candidate
+    path: "E:/AI_FDE/AIAssetRuntime/ModelsHot/ComfyUI/LoRA/project_a_style_lora_v0.1.safetensors"
+    bytes: 114436028
+    base_model_id: sdxl-official-base-v1
+    dataset: icons_books_v0.1
+    trigger_word: prja_icon_style

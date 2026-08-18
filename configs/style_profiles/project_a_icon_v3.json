@@ -1,0 +1,38 @@
+{
+  "style_profile_id": "project_a_icon_v3",
+  "status": "staging",
+  "base_model": {
+    "model_id": "sdxl-official-base-v1",
+    "filename": "sd_xl_base_1.0.safetensors",
+    "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+  },
+  "loras": [
+    {
+      "model_id": "project_a_style_lora",
+      "version": "v0.1",
+      "filename": "project_a_style_lora_v0.1.safetensors",
+      "sha256": "649d5ea88cf16223d1dd810dd706be72e64be1c802d9109561d4daf7d86565b6",
+      "weight": 0.8
+    }
+  ],
+  "workflow_id": "local_sdxl_icon_t2i",
+  "prompt_template_version": "3.1",
+  "trigger_word": "prja_icon_style",
+  "generation_limits": {
+    "width": 1024,
+    "height": 1024,
+    "steps_min": 28,
+    "steps_max": 40,
+    "cfg_min": 4.5,
+    "cfg_max": 7.0,
+    "candidate_count_max": 8,
+    "auto_retry_max": 2
+  },
+  "output": {
+    "master_size": 512,
+    "delivery_sizes": [512, 256, 128, 64, 32],
+    "color_space": "sRGB",
+    "alpha_required": true,
+    "safe_margin_pct": 10
+  }
+}
